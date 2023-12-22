@@ -1,0 +1,9 @@
+Origin Data Global Limited is a leading independent distributor of [electronic components](https://www.origin-ic.net/en/content-search/articles-detail/What-are-Electronic-Components-/179). Our primary focus is assisting customers in sourcing obsolete, end-of-life, hard-to-find and commonly used parts. Drawing on our extensive network and industry expertise, we provide timely, reliable [quotes](https://www.origin-ic.net/en/quote) for hard-to-source electronic components and peripherals, ensuring fast delivery that our customers can rely on.
+
+At Origin Data, our stores display [millions of parts](https://www.origin-ic.net/en/products/) to meet the diverse needs of our loyal global OEM customer base. Our commitment to excellent customer service and market flexibility has earned us an excellent reputation in the industry.
+
+One of our core strengths lies in our strict quality assurance (QA) system and professional [quality control (QC)](https://www.origin-ic.net/en/quality) team. We work together to ensure that our products and services meet the highest quality standards. To further validate our commitment to quality, we are proud to be members of [ERAI](https://www.origin-ic.net/en/page/certifications) and hold certifications such as [ESD, AS9120B, ISO9001, ISO14001](https://www.origin-ic.net/en/page/certifications) and more.
+
+What sets us apart is our experienced staff who have deep industry knowledge and years of experience in the field. This allows us to work closely with our customers to understand their unique needs and provide tailor-made solutions.
+
+At Origin Data, we strive to exceed our customers' expectations, provide exceptional service, and meet all of your electronic component needs.
